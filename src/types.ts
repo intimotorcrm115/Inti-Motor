@@ -65,7 +65,7 @@ export const SERVICE_ITEMS: ServiceItem[] = [
   // Tune Up / Servis Rutin
   {
     id: 'routine_tuneup',
-    name: 'Servis Rutin + Pembersihan Injeksi',
+    name: 'Servis Lengkap',
     category: 'tuneup',
     description: 'Pembersihan Throttle Body/Karburator, reset ECU, setel rantai, cek kelistrikan, tekanan ban, & 15 poin pemeriksaan AHASS.',
     basePrice: 90000,
@@ -98,7 +98,7 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     name: 'Ganti Oli AHM MPX 2 (Matic)',
     category: 'oil',
     description: 'Oli standar Honda untuk efisiensi bahan bakar maksimal dan perlindungan mesin kopling kering (Matic).',
-    basePrice: 67000,
+    basePrice: 79000,
     pricingType: 'flat'
   },
   {
@@ -106,7 +106,7 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     name: 'Ganti Oli AHM SPX 2 (Matic Premium-Sintetis)',
     category: 'oil',
     description: 'Oli full-synthetic premium untuk perlindungan mesin matic di temperatur tinggi. Performa lebih ringan.',
-    basePrice: 80500,
+    basePrice: 78500,
     pricingType: 'flat'
   },
   {
@@ -130,7 +130,7 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     name: 'Ganti Oli Gardan / Gear Oil (Matic)',
     category: 'oil',
     description: 'Pelumas gigi transmisi matic resmi AHM. Mencegah keausan gigi reduksi dan meredam kebisingan.',
-    basePrice: 15000,
+    basePrice: 20000,
     pricingType: 'flat'
   },
 
@@ -156,7 +156,7 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     name: 'Saringan Udara (Viscous Element Air Filter)',
     category: 'parts',
     description: 'Dilengkapi pelumas khusus penyaring debu halus, melindungi piston dari goresan partikel asing.',
-    basePrice: 50000,
+    basePrice: 57000,
     pricingType: 'flat'
   },
   {

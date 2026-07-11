@@ -32,8 +32,17 @@ export default function HoursFAQ() {
       const currentDecimalTime = hour + minutes / 60;
 
       if (day === 0) { // Sunday
-        setIsOpenNow(false);
-        setStatusMessage('Tutup - Buka kembali Hari Senin pukul 08.00 WIB');
+        // Sunday: 07.00 - 16.00
+        if (currentDecimalTime >= 7.0 && currentDecimalTime < 16.0) {
+          setIsOpenNow(true);
+          setStatusMessage('Buka Sekarang - Silakan berkunjung! Tutup pukul 16.00 WIB');
+        } else if (currentDecimalTime < 7.0) {
+          setIsOpenNow(false);
+          setStatusMessage('Tutup - Buka pukul 07.00 WIB pagi ini');
+        } else {
+          setIsOpenNow(false);
+          setStatusMessage('Tutup - Buka kembali besok pagi pukul 08.00 WIB');
+        }
       } else {
         // Mon-Sat: 08.00 - 16.00
         if (currentDecimalTime >= 8.0 && currentDecimalTime < 16.0) {
@@ -43,8 +52,9 @@ export default function HoursFAQ() {
           setIsOpenNow(false);
           setStatusMessage('Tutup - Buka pukul 08.00 WIB pagi ini');
         } else {
+          const nextOpenHour = day === 6 ? '07.00' : '08.00';
           setIsOpenNow(false);
-          setStatusMessage('Tutup - Buka kembali besok pagi pukul 08.00 WIB');
+          setStatusMessage(`Tutup - Buka kembali besok pagi pukul ${nextOpenHour} WIB`);
         }
       }
     };
@@ -64,13 +74,13 @@ export default function HoursFAQ() {
   };
 
   const daysSchedule = [
-    { name: 'Senin', hours: '08.00 - 16.00', active: true },
-    { name: 'Selasa', hours: '08.00 - 16.00', active: true },
-    { name: 'Rabu', hours: '08.00 - 16.00', active: true },
-    { name: 'Kamis', hours: '08.00 - 16.00', active: true },
-    { name: 'Jumat', hours: '08.00 - 16.00', active: true },
-    { name: 'Sabtu', hours: '08.00 - 16.00', active: true },
-    { name: 'Minggu', hours: 'Tutup (Hari Libur)', active: false },
+    { name: 'Senin', hours: '07.00 - 16.00', active: true },
+    { name: 'Selasa', hours: '07.00 - 16.00', active: true },
+    { name: 'Rabu', hours: '07.00 - 16.00', active: true },
+    { name: 'Kamis', hours: '07.00 - 16.00', active: true },
+    { name: 'Jumat', hours: '07.00 - 16.00', active: true },
+    { name: 'Sabtu', hours: '07.00 - 16.00', active: true },
+    { name: 'Minggu', hours: '07.00 - 16.00', active: true },
   ];
 
   return (
