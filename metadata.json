@@ -1,0 +1,6 @@
+{
+  "name": "AHASS Inti Motor 1",
+  "description": "Website resmi Bengkel Resmi Honda AHASS Inti Motor 1 Magelang. Servis terpercaya, suku cadang asli, dan mekanik ahli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
