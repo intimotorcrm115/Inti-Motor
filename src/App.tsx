@@ -44,7 +44,7 @@ export default function App() {
           <span>PROMO BULAN INI:</span>
         </span>
         <span className="font-normal text-shadow-sm text-red-100">
-          Diskon Jasa Servis Rutin 10% khusus booking online setiap hari Selasa & Rabu!
+          Diskon khusus mahasiswa 50% khusus booking online setiap hari Selasa & Rabu!
         </span>
         <button
           onClick={handleOpenBooking}

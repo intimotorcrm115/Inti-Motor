@@ -149,7 +149,7 @@ export default function Estimator() {
       `%0AMohon konfirmasi booking saya. Terima kasih!`;
 
     // Open WhatsApp
-    const waUrl = `https://wa.me/6288803000123?text=${textMessage}`;
+    const waUrl = `https://wa.me/6285290427290?text=${textMessage}`;
     window.open(waUrl, '_blank');
     setBookingSuccess(true);
   };

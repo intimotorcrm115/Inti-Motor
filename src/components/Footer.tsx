@@ -68,8 +68,8 @@ export default function Footer() {
                 <Phone className="w-4 h-4 text-honda-red shrink-0 mt-0.5" />
                 <div>
                   <span className="block font-bold text-gray-300">Hotline Bengkel:</span>
-                  <a href="tel:088803000123" className="hover:text-white mt-1 block">
-                    0888-0300-0123
+                  <a href="tel:085290427290" className="hover:text-white mt-1 block">
+                    0852-9042-7290
                   </a>
                 </div>
               </div>
@@ -78,8 +78,8 @@ export default function Footer() {
                 <MessageCircle className="w-4 h-4 text-honda-red shrink-0 mt-0.5 fill-current" />
                 <div>
                   <span className="block font-bold text-gray-300">Layanan WhatsApp:</span>
-                  <a href="https://wa.me/6288803000123" target="_blank" rel="noopener noreferrer" className="hover:text-white mt-1 block">
-                    62 888-0300-0123
+                  <a href="https://wa.me/6285290427290" target="_blank" rel="noopener noreferrer" className="hover:text-white mt-1 block">
+                    62 852-9042-7290
                   </a>
                 </div>
               </div>

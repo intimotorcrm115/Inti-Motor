@@ -82,11 +82,11 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     name: 'Servis CVT + Greasing (Khusus Matic)',
     category: 'tuneup',
     description: 'Bongkar blok CVT, pembersihan komponen, amplas mangkok kopling, & pemberian grease (pelumas) CVT khusus Honda.',
-    basePrice: 35000,
+    basePrice: 55000,
     pricingType: 'by_category',
     categoryModifiers: {
-      'matic_sm': 35000,
-      'matic_lg': 45000,
+      'matic_sm': 55000,
+      'matic_lg': 65000,
       'bebek': 0, // Not applicable
       'sport': 0  // Not applicable
     }
@@ -106,7 +106,7 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     name: 'Ganti Oli AHM SPX 2 (Matic Premium-Sintetis)',
     category: 'oil',
     description: 'Oli full-synthetic premium untuk perlindungan mesin matic di temperatur tinggi. Performa lebih ringan.',
-    basePrice: 78500,
+    basePrice: 94500,
     pricingType: 'flat'
   },
   {

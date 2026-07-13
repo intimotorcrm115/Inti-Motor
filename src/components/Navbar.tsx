@@ -73,11 +73,11 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center space-x-3">
             <a
-              href="tel:088803000123"
+              href="tel:085290427290"
               className="flex items-center space-x-1.5 text-xs text-gray-300 hover:text-white transition-colors py-1.5 px-3 border border-gray-600 rounded-lg"
             >
               <Phone className="w-3.5 h-3.5 text-honda-red" />
-              <span>0888-0300-0123</span>
+              <span>62-8529-0427-290</span>
             </a>
             
             <button
@@ -118,11 +118,11 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
           ))}
           <div className="pt-4 pb-2 border-t border-gray-800 px-3 flex flex-col space-y-3">
             <a
-              href="tel:088803000123"
+              href="tel:085290427290"
               className="flex items-center space-x-3 text-sm text-gray-300 hover:text-white py-2"
             >
               <Phone className="w-4 h-4 text-honda-red" />
-              <span>Hubungi: 0888-0300-0123</span>
+              <span>Hubungi: 62-8529-0427-290</span>
             </a>
             <button
               id="mobile-nav-booking-btn"

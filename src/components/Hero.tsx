@@ -7,7 +7,7 @@ interface HeroProps {
 
 export default function Hero({ onOpenBooking }: HeroProps) {
   // Deep-link to WhatsApp with a prefilled message for a professional touch
-  const whatsappUrl = `https://wa.me/6288803000123?text=Halo%2520AHASS%2520Inti%2520Motor%25201%2520Magelang,%2520saya%2520ingin%2520tanya%2520mengenai%2520booking%2520servis%2520motor%2520Honda%2520saya.`;
+  const whatsappUrl = `https://wa.me/6285290427290?text=Halo%2520AHASS%2520Inti%2520Motor%25201%2520Magelang,%2520saya%2520ingin%2520tanya%2520mengenai%2520booking%2520servis%2520motor%2520Honda%2520saya.`;
 
   return (
     <section id="herosection" className="bg-gray-100 pt-24 pb-8 px-4 sm:px-6 lg:px-8">
@@ -20,7 +20,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
             {/* Background Graphic Overlay */}
             <div className="absolute inset-0 z-0">
               <img
-                src="/src/assets/images/inti_motor_maps_photo_1782805309751.jpg"
+                src="/src/assets/images/regenerated_image_1783749743955.jpg"
                 alt="Bengkel Honda AHASS Inti Motor 1"
                 className="w-full h-full object-cover object-center opacity-30 transition-transform duration-700 group-hover:scale-105"
                 referrerPolicy="no-referrer"
@@ -44,7 +44,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
               {/* Main Headline */}
               <h1 className="font-display font-black text-white text-3xl sm:text-4xl md:text-5xl lg:text-5xl tracking-tight leading-tight mb-4 text-balance text-shadow-md">
                 AHASS Inti Motor Magelang <br />
-                <span className="text-honda-red font-black">Legenda Hidup</span> Sejak 1992
+                <span className="text-honda-red font-black">Legenda Hidup</span> Sejak 1972
               </h1>
 
               {/* Sub-headline */}
@@ -109,11 +109,11 @@ export default function Hero({ onOpenBooking }: HeroProps) {
               <div className="flex flex-col gap-2.5">
                 <div className="flex justify-between items-center text-xs sm:text-sm">
                   <span className="font-semibold text-gray-700">Senin - Sabtu</span>
-                  <span className="text-honda-red font-bold font-mono">08.00 - 16.00</span>
+                  <span className="text-honda-red font-bold font-mono">07.00 - 16.00</span>
                 </div>
                 <div className="flex justify-between items-center text-xs sm:text-sm">
                   <span className="font-semibold text-gray-400 font-medium">Minggu</span>
-                  <span className="text-gray-400 font-bold font-mono">Tutup</span>
+                  <span className="text-gray-400 font-bold font-mono">Tetap Buka</span>
                 </div>
               </div>
 

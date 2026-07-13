@@ -31,31 +31,16 @@ export default function HoursFAQ() {
       const minutes = wibTime.getMinutes();
       const currentDecimalTime = hour + minutes / 60;
 
-      if (day === 0) { // Sunday
-        // Sunday: 07.00 - 16.00
-        if (currentDecimalTime >= 7.0 && currentDecimalTime < 16.0) {
-          setIsOpenNow(true);
-          setStatusMessage('Buka Sekarang - Silakan berkunjung! Tutup pukul 16.00 WIB');
-        } else if (currentDecimalTime < 7.0) {
-          setIsOpenNow(false);
-          setStatusMessage('Tutup - Buka pukul 07.00 WIB pagi ini');
-        } else {
-          setIsOpenNow(false);
-          setStatusMessage('Tutup - Buka kembali besok pagi pukul 08.00 WIB');
-        }
+      // Every day is 07.00 - 16.00
+      if (currentDecimalTime >= 7.0 && currentDecimalTime < 16.0) {
+        setIsOpenNow(true);
+        setStatusMessage('Buka Sekarang - Silakan berkunjung! Tutup pukul 16.00 WIB');
+      } else if (currentDecimalTime < 7.0) {
+        setIsOpenNow(false);
+        setStatusMessage('Tutup - Buka pukul 07.00 WIB pagi ini');
       } else {
-        // Mon-Sat: 08.00 - 16.00
-        if (currentDecimalTime >= 8.0 && currentDecimalTime < 16.0) {
-          setIsOpenNow(true);
-          setStatusMessage('Buka Sekarang - Silakan berkunjung! Tutup pukul 16.00 WIB');
-        } else if (currentDecimalTime < 8.0) {
-          setIsOpenNow(false);
-          setStatusMessage('Tutup - Buka pukul 08.00 WIB pagi ini');
-        } else {
-          const nextOpenHour = day === 6 ? '07.00' : '08.00';
-          setIsOpenNow(false);
-          setStatusMessage(`Tutup - Buka kembali besok pagi pukul ${nextOpenHour} WIB`);
-        }
+        setIsOpenNow(false);
+        setStatusMessage('Tutup - Buka kembali besok pagi pukul 07.00 WIB');
       }
     };
 

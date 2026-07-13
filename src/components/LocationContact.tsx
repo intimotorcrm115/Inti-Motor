@@ -16,7 +16,7 @@ export default function LocationContact() {
   const [copied, setCopied] = useState(false);
 
   const address = 'Jl. Ahmad Yani No.31, Magelang, Kec. Magelang Tengah, Kota Magelang, Jawa Tengah 56117';
-  const phone = '0888-0300-0123';
+  const phone = '62-8529-0427-290';
 
   const copyToClipboard = () => {
     navigator.clipboard.writeText(address);
